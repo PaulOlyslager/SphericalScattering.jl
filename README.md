@@ -28,6 +28,7 @@ The following aspects are implemented (✔) and planned (⌛):
     + ✔ Field of electric/magnetic dipole
     + ✔ TE/TM spherical vector waves
     + ✔ Uniform static electric field
+    + ✔ Field given by its potentials (Lorenz gauge, PEC sphere)
     + ⌛ Static charge(s)
 
 - Acoustic
@@ -56,6 +57,7 @@ The following aspects are implemented (✔) and planned (⌛):
     - ✔ Radar cross section (RCS)
     - ⌛ Surface currents
     - ✔ Scalar potentials 
+    - ✔ Vector potentials (and the far fields of both potentials)
     - ✔ Displacement fields 
     - ✔ Scalar potential jump 
 

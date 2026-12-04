@@ -39,7 +39,7 @@ Boundary
 
 See [`Sphere`](@ref SphericalScattering.Sphere), [`Spheroid`](@ref), [`OblateSpheroid`](@ref), [`ProlateSpheroid`](@ref), [`Boundary`](@ref SphericalScattering.Boundary), [`ElectromagneticBoundary`](@ref), [`AcousticBoundary`](@ref), [`PEC`](@ref), [`Dielectric`](@ref), [`Layered`](@ref), [`ThinImpedanceLayer`](@ref), [`SoundHard`](@ref), and [`SoundSoft`](@ref).
 
-A condition which requires data, such as the filling of a [`Dielectric`](@ref), is stored as a value besides being the type parameter, `sp.boundary`, whereas a parameter-free one, such as [`PEC`](@ref) or [`SoundHard`](@ref), occupies no memory.
+A condition which requires data, such as the filling of a [`Dielectric`](@ref), is stored as a value besides being the type parameter, `sp.boundary`, whereas a parameter-free one, such as [`SoundHard`](@ref), occupies no memory. A [`PEC`](@ref) carries the condition which fixes the monopole of the potentials scattered for a [`PotentialExcitation`](@ref), the fields not depending on it.
 
 !!! note
     A sphere is not a special case of a spheroid: the spheroidal coordinates degenerate for a sphere, see the [oblate](@ref oblateCoords) and the [prolate](@ref prolateCoords) spheroidal coordinates. A disc, in contrast, is the oblate spheroid of vanishing polar radius.

@@ -182,7 +182,7 @@ function Δfieldₙ(sphere, excitation::PlaneWave, quantity::FarFieldMagnetic, r
     aₙ = coeffs[1]
     bₙ = coeffs[2]
 
- 
+
     ΔHϑ = -im * im^n * (sinϕ / k) * (aₙ * Mn_ϑ + bₙ * Nn_ϑ)
     ΔHϕ = -im * im^n * (cosϕ / k) * (aₙ * Mn_ϕ + bₙ * Nn_ϕ)
 

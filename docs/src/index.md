@@ -59,7 +59,7 @@ The following aspects are implemented (✔) and planned (⌛):
     <tr>
       <th class="ft-left" rowspan="2">object</th>
       <th class="ft-left" rowspan="2">boundary</th>
-      <th colspan="8">electromagnetic excitation</th>
+      <th colspan="9">electromagnetic excitation</th>
     </tr>
     <tr>
       <th>plane wave</th>
@@ -70,24 +70,25 @@ The following aspects are implemented (✔) and planned (⌛):
       <th>TE/TM modes</th>
       <th>uniform static field</th>
       <th>static charge(s)</th>
+      <th>potentials</th>
     </tr>
   </thead>
   <tbody>
-    <tr class="ft-group"><th colspan="10">Spheres</th></tr>
-    <tr><td class="ft-object" rowspan="6"> </td><td>PEC</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">⌛</td></tr>
-    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td>dielectric</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td></tr>
-    <tr><td>multilayer dielectric</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td></tr>
-    <tr><td>multilayer dielectric with PEC core</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td></tr>
-    <tr><td>dielectric with thin impedance layer</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">✔</td><td class="ft-check">➖</td></tr>
+    <tr class="ft-group"><th colspan="11">Spheres</th></tr>
+    <tr><td class="ft-object" rowspan="6"> </td><td>PEC</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">✔</td></tr>
+    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>dielectric</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>multilayer dielectric</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>multilayer dielectric with PEC core</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">✔</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>dielectric with thin impedance layer</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">➖</td><td class="ft-check">✔</td><td class="ft-check">➖</td><td class="ft-check">➖</td></tr>
 
-    <tr class="ft-group"><th colspan="10">Spheroids</th></tr>
-    <tr><td class="ft-object" rowspan="2">prolate</td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td class="ft-object" rowspan="2">oblate</td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td class="ft-object" rowspan="2">disc<br/><span class="ft-note">flat oblate spheroid</span></td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
-    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr class="ft-group"><th colspan="11">Spheroids</th></tr>
+    <tr><td class="ft-object" rowspan="2">prolate</td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td class="ft-object" rowspan="2">oblate</td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td class="ft-object" rowspan="2">disc<br/><span class="ft-note">flat oblate spheroid</span></td><td>PEC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
+    <tr><td>PMC</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td><td class="ft-check">⌛</td></tr>
   </tbody>
 </table>
 </div>

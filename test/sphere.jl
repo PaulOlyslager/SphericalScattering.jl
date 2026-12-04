@@ -112,7 +112,13 @@ end
         @test pec === SS.Sphere(; radius=1.0, boundary=PEC())
         @test pec === PECSphere(1.0)
         @test pec isa Scatterer{PEC}
-        @test sizeof(pec) == sizeof(1.0)
+
+        # --- the PEC carries the formulation fixing the monopole of the scattered potentials, see `PotentialExcitation`
+        @test pec.boundary.monopole === :vpie_v
+        @test PECSphere(; radius=1.0, monopole=:vpie_c) === SS.Sphere(; radius=1.0, boundary=PEC(:vpie_c))
+        @test PECSphere(1.0, :vpie_c).boundary.monopole === :vpie_c
+        @test_throws ErrorException PEC(:coulomb)
+        @test_throws ErrorException PEC(:vpie)
 
         # --- a condition requiring data is passed as a value; the alias keeps the parameters of the former type
         md = Medium(2.0, 1.0)

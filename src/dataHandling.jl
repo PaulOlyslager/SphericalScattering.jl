@@ -30,6 +30,39 @@ struct ScalarPotentialJump <: Field
     locations
 end
 
+"""
+    VectorPotential(locations)
+
+The vector potential ``\\mathbf{A}`` in the Lorenz gauge at the given locations, see [`PotentialExcitation`](@ref).
+"""
+struct VectorPotential <: Field
+    locations
+end
+
+"""
+    VectorPotentialFarField(locations)
+
+The far field ``\\mathbf{A}_\\infty`` of the vector potential in the directions of the given locations, that is,
+``\\mathbf{A}(\\mathbf{r}) ≈ \\mathrm{e}^{-\\mathrm{j}kr} / r \\, \\mathbf{A}_\\infty(\\hat{\\mathbf{r}})``, see
+[`PotentialExcitation`](@ref).
+
+In contrast to the far field of the electric field it has a radial component, which is carried by the gradient part of
+the vector potential.
+"""
+struct VectorPotentialFarField <: Field
+    locations
+end
+
+"""
+    ScalarPotentialFarField(locations)
+
+The far field ``Φ_\\infty`` of the scalar potential in the directions of the given locations, that is,
+``Φ(\\mathbf{r}) ≈ \\mathrm{e}^{-\\mathrm{j}kr} / r \\, Φ_\\infty(\\hat{\\mathbf{r}})``, see [`PotentialExcitation`](@ref).
+"""
+struct ScalarPotentialFarField <: Field
+    locations
+end
+
 struct Pressure <: Field
     locations
 end

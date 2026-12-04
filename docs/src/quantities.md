@@ -18,7 +18,10 @@ The locations are Cartesian points, e.g., `SVector`s, in an array of any shape, 
 | `ElectricField` | electromagnetic | field | vector | all electromagnetic excitations |
 | `MagneticField` | electromagnetic | field | vector | the time-harmonic excitations |
 | `FarField` | both | far field | vector (electromagnetic), scalar (acoustic) | the time-harmonic excitations |
-| `ScalarPotential` | electromagnetic | field | scalar | the [uniform static field](@ref uniformEx) |
+| `ScalarPotential` | electromagnetic | field | scalar | the [uniform static field](@ref uniformEx) and the [potentials](@ref potentialsEx) |
+| [`VectorPotential`](@ref) | electromagnetic | field | vector | the [potentials](@ref potentialsEx) |
+| [`VectorPotentialFarField`](@ref) | electromagnetic | far field | vector | the [potentials](@ref potentialsEx) |
+| [`ScalarPotentialFarField`](@ref) | electromagnetic | far field | scalar | the [potentials](@ref potentialsEx) |
 | `DisplacementField` | electromagnetic | field | vector | the [dielectric sphere with thin impedance layer](@ref dielecimped) |
 | `ScalarPotentialJump` | electromagnetic | field | scalar | the [dielectric sphere with thin impedance layer](@ref dielecimped) |
 | `Pressure` | acoustic | field | scalar | all acoustic excitations |
@@ -44,10 +47,10 @@ The far field depends on the direction of the locations only, their distance fro
 ```math
 \bm e^\mathrm{sc}_\infty(\hat{\bm r}) = \lim_{r \rightarrow \infty} r \, \mathrm{e}^{\mathrm{j} k r} \, \bm e^\mathrm{sc}(\bm r) \,,
 ```
-and likewise for the acoustic pressure.
+and likewise for the acoustic pressure and for the [potentials](@ref potentialsEx), `VectorPotentialFarField` and `ScalarPotentialFarField`.
 
 !!! note
-    The total far field is not defined for a plane wave and for a spherical mode, since their incident far fields do not exist. For these excitations, `field(sp, ex, FarField(locations))` throws an error, while the scattered far field is available.
+    The total far field is not defined for a plane wave, for a spherical mode, and for an excitation given by its potentials, since their incident far fields do not exist. For these excitations, `field(sp, ex, FarField(locations))` throws an error, while the scattered far field is available.
 
 
 ---

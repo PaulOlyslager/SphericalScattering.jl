@@ -10,16 +10,20 @@ const PECSphere = Sphere{PEC}
 
 """
     PECSphere(
-        radius = error("missing argument `radius`"),
+        radius   = error("missing argument `radius`"),
+        monopole = :vpie_v,
     )
 
 Constructor for the PEC sphere, that is, for a [`Sphere`](@ref) with the boundary condition [`PEC`](@ref).
 
+The `monopole` fixes the residual gauge of the potentials scattered for a [`PotentialExcitation`](@ref) as in one of
+the formulations of the VPIE, `:vpie_v` or `:vpie_c`, see [`PEC`](@ref). The fields do not depend on it.
+
 `PECSphere` is an alias of `Sphere{PEC}`, so that it can be dispatched on as well.
 """
-PECSphere(; radius=error("missing argument `radius`")) = PECSphere(radius)
+PECSphere(; radius=error("missing argument `radius`"), monopole::Symbol=:vpie_v) = PECSphere(radius, monopole)
 
-PECSphere(radius) = Sphere(radius, PEC())
+PECSphere(radius, monopole::Symbol=:vpie_v) = Sphere(radius, PEC(monopole))
 
 
 const DielectricSphere{C,R} = Sphere{Dielectric{C},R}

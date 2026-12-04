@@ -33,9 +33,11 @@ export Excitation
 export PlaneWave
 export UniformField
 export ElectricRingCurrent, MagneticRingCurrent
+export PotentialExcitation, PotentialMieSolution
 export FarField, ElectricField, MagneticField, FarFieldMagnetic
 export DisplacementField
 export ScalarPotential, ScalarPotentialJump
+export VectorPotential, VectorPotentialFarField, ScalarPotentialFarField
 export Medium, Parameter
 export μ0, ε0
 
@@ -59,6 +61,7 @@ export Spheroid, OblateSpheroid, ProlateSpheroid, Disc
 export outwardNormal, outwardNormals
 export equatorialRadius, polarRadius, isdisc
 export field, scatteredfield
+export potentialsolution
 export rcs
 export sphericalGridPoints, phiCutPoints, thetaCutPoints, surfacePoints
 export numlayers, layer
@@ -106,6 +109,12 @@ include("electromagnetics/sphericalModes/scattered.jl")
 include("electromagnetics/UniformField/excitation.jl")
 include("electromagnetics/UniformField/incident.jl")
 include("electromagnetics/UniformField/scattered.jl")
+
+include("electromagnetics/potentials/excitation.jl")
+include("electromagnetics/potentials/incident.jl")
+include("electromagnetics/potentials/functions.jl")
+include("electromagnetics/potentials/projection.jl")
+include("electromagnetics/potentials/scattered.jl")
 
 
 include("acoustics/sphere/types.jl")

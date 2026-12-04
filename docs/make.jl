@@ -30,6 +30,7 @@ makedocs(;
                 "Ring Currents" => "electromagnetic/ringCurrents.md",
                 "Spherical Modes" => "electromagnetic/sphModes.md",
                 "Uniform Static Field" => "electromagnetic/uniformStatic.md",
+                "Potentials" => "electromagnetic/potentials.md",
             ],
             "Radar Cross Section" => "electromagnetic/rcs.md",
         ],
